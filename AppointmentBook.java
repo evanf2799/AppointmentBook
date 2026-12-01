@@ -7,7 +7,9 @@ public class AppointmentBook {
         return schedule[period - 1][minute];
     }
     private void reserveBlock(int period, int startMinute, int duration) {
-        //impl not shown
+        for(int i = startMinute; i < startMinute + duration; i++) {
+            schedule[period - 1][i] = false;
+        }
     }
     public int findFreeBlock(int period, int duration) {
         int block = 0;
