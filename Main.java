@@ -8,6 +8,6 @@ public class Main {
         // make minutes 50-59 avaliable
         for(int i = 50; i < 60; i++) schedule[1][i] = true;
         AppointmentBook a = new AppointmentBook(schedule);
-        System.out.println(a.findFreeBlock(2, 15));
+        System.out.println(a.findFreeBlock(2, 15)); // test case
     }
 }
