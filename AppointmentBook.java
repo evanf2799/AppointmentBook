@@ -15,7 +15,6 @@ public class AppointmentBook {
             if (isMinuteFree(period, i)) {
                 block++;
                 if (block == duration) return i - duration + 1;
-                
             }
             else block = 0;
         }
